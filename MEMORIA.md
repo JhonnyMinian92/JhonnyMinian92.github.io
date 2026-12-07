@@ -1446,6 +1446,16 @@ Actualización 2026-10-11 — CV ES y EN orientados a empresas de desarrollo de 
 - Python también se cursó en el máster (módulo «Programación en Python», UNIR, nota 8,5/10): tipos y estructuras de datos, funciones y librería estándar, POO, aspectos avanzados, NumPy y pandas, Matplotlib y Seaborn.
 - Orden: perfil, experiencia, experiencia complementaria, formación, proyectos, habilidades técnicas, habilidades blandas y cursos (5 páginas en cada idioma). Los cursos se definen una sola vez, en ES y EN, en `COURSES`.
 
+Actualización 2026-12-07 — CV y web reposicionados como Forward Deployed Engineer + AI Engineer (pedido por Jhonny):
+
+- Titular del CV y de la web: «Forward Deployed Engineer · AI Engineer · Senior Full Stack» (en inglés también en el CV ES, porque los reclutadores buscan esos nombres de rol). Reemplaza al titular «Senior Software Engineer · Full Stack · IA» de la actualización 2026-10-02.
+- El cargo formal en Security Data sigue siendo Desarrollador Senior Full Stack (confirmado por Jhonny). FDE y AI Engineer son posicionamiento: van en titular, perfil y descripción de funciones, no en la lista de cargos.
+- DevOps confirmado por Jhonny (puede defenderlo en entrevista): Docker Compose, Nginx, Apache, Prometheus y Grafana, además de lo respaldado por cursos (Docker, Kubernetes, Jenkins, CI/CD, GitFlow, GitHub Actions, GitLab CI/CD, Linux) y AWS S3 (Security Extensions). Jhonny NO marcó Azure, Google Cloud, AWS más allá de S3, Terraform/Ansible ni Tomcat/WildFly: no agregarlos sin su confirmación.
+- Cursos nuevos: «N8N: Desde Cero a ChatBot con IA» (Udemy, 21-10-2026, 1 h) y «Curso de Programación en Python», título propio UNIR de 75 h y 3 ECTS (estudiado de abril 2025 a septiembre 2026, expedido el 11-11-2026; nota 8,5/10). Total del CV: 61 cursos y 870 h.
+- La banda «Tecnologías que domino» tiene filas de ancho completo (tercer elemento `true` en `stack.groups`): IA y automatización; Lenguajes y frameworks; Bases de datos | Integración; DevOps y CI/CD; Servidores y monitoreo. Si una fila crece, revisar que no se salga del recuadro en ES (los textos en español son más largos).
+- Los puestos de experiencia pueden partirse entre páginas (solo entre viñetas); si se mantienen enteros, Security Data salta a la página 2 y deja media página 1 vacía.
+- Web: título, metadatos, JSON-LD, marca de la cabecera, etiqueta y párrafo del hero, tarjetas de Expertise (IA con LLM/RAG/n8n; «DevOps e infraestructura»; «Forward Deployed Engineering») y formación complementaria alineados con el CV. En la trayectoria se corrigieron erratas y SingExtension figura como SDK en TypeScript, no como extensión.
+
 ---
 
 # 41. EXPECTATIVA SOBRE CALIDAD

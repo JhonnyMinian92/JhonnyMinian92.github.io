@@ -37,11 +37,30 @@ if (requestedLanguage && !['es', 'en'].includes(requestedLanguage)) {
 // Taken from the certificates in assets/certificados, plus the Python module of the master's and the
 // courses listed in earlier CVs that have no PDF there. Item: [name ES, name EN, provider, year, hours, grade].
 const COURSES = [
+  [['IA, automatización y Python', 'AI, automation &amp; Python'], [
+    ['n8n: de cero a chatbot con IA', 'n8n: From Zero to AI Chatbot', 'Udemy', 2026, 1],
+    ['Bases de datos vectoriales y LLM RAG para aplicaciones de IA', 'Vector Databases and LLM RAG for AI Applications', 'Udemy', 2026, 13.5],
+    ['Spring AI: crea APIs inteligentes con Spring Boot', 'Spring AI: Build Intelligent APIs with Spring Boot', 'Udemy', 2026, 7.5],
+    ['Agentes de IA', 'AI Agents', 'Platzi', 2024],
+    ['AWS Machine Learning Foundations', 'AWS Machine Learning Foundations', 'AWS', 2026],
+    ['Programación en Python · título propio UNIR', 'Python Programming · UNIR university certificate', 'UNIR', 2026, 75, 8.5],
+    ['Python', 'Python', 'Platzi', 2024, 36],
+    ['Prompt engineering con ChatGPT', 'Prompt Engineering with ChatGPT', 'Platzi', 2023, 15],
+  ]],
+  [['DevOps, CI/CD y despliegue', 'DevOps, CI/CD &amp; deployment'], [
+    ['DevOps integral: Docker, Kubernetes, Jenkins, GitFlow y CI/CD', 'End-to-End DevOps: Docker, Kubernetes, Jenkins, GitFlow and CI/CD', 'Udemy', 2026, 16.5],
+    ['DevOps (curso profesional)', 'Professional DevOps', 'Platzi', 2023, 16],
+    ['Introducción a DevOps', 'Introduction to DevOps', 'Platzi', 2023, 10],
+    ['DevOps con GitLab', 'DevOps with GitLab', 'Platzi', 2023, 24],
+    ['Git y GitHub (curso profesional)', 'Professional Git and GitHub', 'Platzi', 2023, 22],
+    ['Git y GitHub desde cero a experto', 'Git and GitHub from Zero to Expert', 'Udemy', 2026, 16],
+    ['Introducción al despliegue de aplicaciones', 'Introduction to Application Deployment', 'Platzi', 2023, 11],
+    ['Introducción a la terminal y línea de comandos', 'Introduction to the Terminal and Command Line', 'Platzi', 2023, 11],
+  ]],
   [['Java y Spring', 'Java &amp; Spring'], [
     ['Java Spring', 'Java Spring', 'Platzi', 2023, 16],
     ['Fundamentos de Java Spring Boot', 'Java Spring Boot Fundamentals', 'Platzi', 2023, 16],
     ['Backend con Java: seguridad web con Spring Security', 'Java Backend: Web Security with Spring Security', 'Platzi', 2023, 13],
-    ['Spring AI: crea APIs inteligentes con Spring Boot', 'Spring AI: Build Intelligent APIs with Spring Boot', 'Udemy', 2026, 7.5],
     ['Microservicios y aplicaciones reactivas con WebFlux y Kafka', 'Microservices and Reactive Applications with WebFlux and Kafka', 'Udemy', 2026, 16.5],
     ['Introducción a Java SE', 'Introduction to Java SE', 'Platzi', 2023, 15],
     ['Java SE orientado a objetos', 'Object-Oriented Java SE', 'Platzi', 2023, 16],
@@ -64,28 +83,10 @@ const COURSES = [
     ['Backend con Node.js: base de datos con PostgreSQL', 'Node.js Backend: PostgreSQL Database', 'Platzi', 2024, 21],
     ['Creación de páginas web con ChatGPT', 'Building Web Pages with ChatGPT', 'Platzi', 2023, 9],
   ]],
-  [['Python e inteligencia artificial', 'Python &amp; artificial intelligence'], [
-    ['Python', 'Python', 'Platzi', 2024, 36],
-    ['Programación en Python · Máster en IA', 'Python Programming · Master’s in AI', 'UNIR', 2025, null, 8.5],
-    ['AWS Machine Learning Foundations', 'AWS Machine Learning Foundations', 'AWS', 2026],
-    ['Bases de datos vectoriales y LLM RAG para aplicaciones de IA', 'Vector Databases and LLM RAG for AI Applications', 'Udemy', 2026, 13.5],
-    ['Agentes de IA', 'AI Agents', 'Platzi', 2024],
-    ['Prompt engineering con ChatGPT', 'Prompt Engineering with ChatGPT', 'Platzi', 2023, 15],
-  ]],
   [['Bases de datos', 'Databases'], [
     ['Database Engineer / DBA: PostgreSQL, IBM Db2, MariaDB y NoSQL', 'Database Engineer / DBA: PostgreSQL, IBM Db2, MariaDB and NoSQL', 'Udemy', 2026, 18],
     ['PostgreSQL', 'PostgreSQL', 'Platzi', 2023, 15],
     ['Introducción a MongoDB', 'Introduction to MongoDB', 'Platzi', 2023, 13],
-  ]],
-  [['DevOps, Git y despliegue', 'DevOps, Git &amp; deployment'], [
-    ['DevOps integral: Docker, Kubernetes, Jenkins, GitFlow y CI/CD', 'End-to-End DevOps: Docker, Kubernetes, Jenkins, GitFlow and CI/CD', 'Udemy', 2026, 16.5],
-    ['DevOps (curso profesional)', 'Professional DevOps', 'Platzi', 2023, 16],
-    ['Introducción a DevOps', 'Introduction to DevOps', 'Platzi', 2023, 10],
-    ['DevOps con GitLab', 'DevOps with GitLab', 'Platzi', 2023, 24],
-    ['Git y GitHub (curso profesional)', 'Professional Git and GitHub', 'Platzi', 2023, 22],
-    ['Git y GitHub desde cero a experto', 'Git and GitHub from Zero to Expert', 'Udemy', 2026, 16],
-    ['Introducción al despliegue de aplicaciones', 'Introduction to Application Deployment', 'Platzi', 2023, 11],
-    ['Introducción a la terminal y línea de comandos', 'Introduction to the Terminal and Command Line', 'Platzi', 2023, 11],
   ]],
   [['Arquitectura y calidad de software', 'Software architecture &amp; quality'], [
     ['Ingeniería de software y arquitectura de software', 'Software Engineering and Software Architecture', 'Udemy', 2026, 20],
@@ -137,14 +138,14 @@ const PROJECTS_ES = [
     items: [
       {
         name: 'AutoLink',
-        meta: 'Security Data · sistema distribuido en producción',
+        meta: 'Security Data · sistema distribuido en producción · integraciones B2B',
         text: 'Plataforma para emitir y dar continuidad a trámites de firma electrónica. A partir de un enlace cifrado recupera la solicitud, valida identidad, RUC, correo y trámites duplicados en curso, reutiliza documentos en renovaciones y lleva al usuario a su siguiente paso —biometría, vídeo, pago o revisión— mediante procesos orquestados. Integra telefonía IP con Issabel PBX (Asterisk) sobre PHP 5 y mensajería con APIs de WhatsApp; expone un gateway B2B con autenticación HMAC y payloads cifrados, un buzón de recuperación de solicitudes fallidas, extensión de Chrome, PWA y SDK en TypeScript para integradores.',
         stack: AUTOLINK_STACK,
         link: { href: AUTOLINK_DEMO, label: 'Formulario AutoLink · portal-sd.securitydata.net.ec' },
       },
       {
         name: 'SingExtension',
-        meta: 'Security Data · SDK en TypeScript para integradores',
+        meta: 'Security Data · SDK en TypeScript para integradores externos',
         text: 'SDK en TypeScript que permite integrar AutoLink en plataformas y aplicaciones de otras empresas e instituciones que desean emitir o renovar los productos de Security Data.',
         stack: ['TypeScript', 'SDK', 'AutoLink'],
       },
@@ -178,20 +179,6 @@ const PROJECTS_ES = [
     title: 'Independientes y personales',
     items: [
       {
-        name: 'Cúspide',
-        meta: 'Sistema de control educativo · en producción',
-        text: 'Gestión de clases, pagos, estudiantes y docentes, con panel de alumnos, matrículas, ingresos, gastos y balance mensual.',
-        stack: ['PHP', 'Composer', 'Twig'],
-        link: 'operacionadmin.com',
-      },
-      {
-        name: 'Clinical Admin',
-        meta: 'Gestión clínica · en producción',
-        text: 'Agenda de citas por paciente, médico y especialidad, con estados de atención y confirmaciones por correo electrónico y WhatsApp.',
-        stack: ['PHP', 'MySQL'],
-        link: 'clinical-admin.xo.je',
-      },
-      {
         name: 'Mnemosine',
         meta: 'Memoria y contexto para agentes de IA · V1 en pruebas',
         text: 'Arquitectura de memoria de corto y largo plazo, episódica, semántica, procedimental y de entidades, con conocimiento, reglas, tareas y skills reutilizables por rol, lenguaje y arquitectura. Una API entrega a cada proyecto solo el contexto que necesita para que los agentes den continuidad al trabajo entre sesiones.',
@@ -209,6 +196,20 @@ const PROJECTS_ES = [
         meta: 'Atención al cliente omnicanal · multiempresa',
         text: 'Chat que unifica WhatsApp, Facebook Messenger, Instagram, Telegram, Discord y correo electrónico en una sola bandeja de atención por empresa.',
       },
+      {
+        name: 'Cúspide',
+        meta: 'Sistema de control educativo · en producción',
+        text: 'Gestión de clases, pagos, estudiantes y docentes, con panel de alumnos, matrículas, ingresos, gastos y balance mensual.',
+        stack: ['PHP', 'Composer', 'Twig'],
+        link: 'operacionadmin.com',
+      },
+      {
+        name: 'Clinical Admin',
+        meta: 'Gestión clínica · en producción',
+        text: 'Agenda de citas por paciente, médico y especialidad, con estados de atención y confirmaciones por correo electrónico y WhatsApp.',
+        stack: ['PHP', 'MySQL'],
+        link: 'clinical-admin.xo.je',
+      },
     ],
   },
 ];
@@ -219,14 +220,14 @@ const PROJECTS_EN = [
     items: [
       {
         name: 'AutoLink',
-        meta: 'Security Data · distributed system in production',
+        meta: 'Security Data · distributed system in production · B2B integrations',
         text: 'Platform for issuing and continuing electronic-signature procedures. An encrypted link restores the request, validates identity, tax ID (RUC), email and duplicate in-flight procedures, reuses documents on renewals and guides users to their next step —biometrics, video, payment or review— through orchestrated workflows. It integrates IP telephony through Issabel PBX (Asterisk) on PHP 5 and messaging through WhatsApp APIs, and exposes a B2B gateway with HMAC authentication and encrypted payloads, an inbox to recover failed requests, a Chrome extension, a PWA and a TypeScript SDK for integrators.',
         stack: AUTOLINK_STACK,
         link: { href: AUTOLINK_DEMO, label: 'AutoLink form · portal-sd.securitydata.net.ec' },
       },
       {
         name: 'SingExtension',
-        meta: 'Security Data · TypeScript SDK for integrators',
+        meta: 'Security Data · TypeScript SDK for external integrators',
         text: 'TypeScript SDK that lets other companies and institutions embed AutoLink in their own platforms and apps to issue or renew Security Data products.',
         stack: ['TypeScript', 'SDK', 'AutoLink'],
       },
@@ -260,20 +261,6 @@ const PROJECTS_EN = [
     title: 'Independent &amp; personal',
     items: [
       {
-        name: 'Cúspide',
-        meta: 'Education management system · in production',
-        text: 'Classes, payments, students and teachers, with a dashboard for students, enrollments, income, expenses and monthly balance.',
-        stack: ['PHP', 'Composer', 'Twig'],
-        link: 'operacionadmin.com',
-      },
-      {
-        name: 'Clinical Admin',
-        meta: 'Clinic management · in production',
-        text: 'Appointment scheduling by patient, doctor and specialty, with attendance status and email and WhatsApp confirmations.',
-        stack: ['PHP', 'MySQL'],
-        link: 'clinical-admin.xo.je',
-      },
-      {
         name: 'Mnemosine',
         meta: 'Memory and context for AI agents · V1 in testing',
         text: 'Short- and long-term, episodic, semantic, procedural and entity memory architecture, with knowledge, rules, tasks and reusable skills by role, language and architecture. An API gives each project only the context it needs so agents can carry work forward across sessions.',
@@ -291,6 +278,20 @@ const PROJECTS_EN = [
         meta: 'Omnichannel customer service · multi-company',
         text: 'Chat that brings WhatsApp, Facebook Messenger, Instagram, Telegram, Discord and email together in a single support inbox per company.',
       },
+      {
+        name: 'Cúspide',
+        meta: 'Education management system · in production',
+        text: 'Classes, payments, students and teachers, with a dashboard for students, enrollments, income, expenses and monthly balance.',
+        stack: ['PHP', 'Composer', 'Twig'],
+        link: 'operacionadmin.com',
+      },
+      {
+        name: 'Clinical Admin',
+        meta: 'Clinic management · in production',
+        text: 'Appointment scheduling by patient, doctor and specialty, with attendance status and email and WhatsApp confirmations.',
+        stack: ['PHP', 'MySQL'],
+        link: 'clinical-admin.xo.je',
+      },
     ],
   },
 ];
@@ -301,17 +302,19 @@ const CONTENT = {
     lang: 'es',
     locale: 'es-EC',
     file: 'Jhonny-Minan-CV-ES.pdf',
-    docTitle: 'Jhonny Miñan — Currículum',
-    title: 'Senior Software Engineer · Full Stack · Inteligencia Artificial',
+    docTitle: 'Jhonny Miñan — Currículum · Forward Deployed Engineer · AI Engineer',
+    title: 'Forward Deployed Engineer · AI Engineer · Senior Full Stack',
     subtitle: 'Ingeniero de Sistemas · Máster en Inteligencia Artificial',
     stack: {
       label: 'Tecnologías que domino',
+      // A third item set to true makes the row span the whole band.
       groups: [
-        ['Lenguajes', ['Java', 'PHP', 'Python', 'C#', 'TypeScript']],
+        ['IA y automatización', ['Agentes de IA', 'LLM', 'RAG', 'n8n', 'Machine Learning', 'Deep Learning', 'NLP'], true],
+        ['Lenguajes y frameworks', ['Java', 'Python', 'TypeScript', 'PHP', 'C#', 'Spring Boot', 'Angular', 'Laravel', 'React'], true],
         ['Bases de datos', ['PostgreSQL', 'MySQL', 'Redis']],
-        ['Frameworks', ['Spring Boot', 'Laravel', 'Angular', 'React']],
-        ['DevOps y Git', ['Docker', 'GitHub', 'GitLab']],
-        ['IA y automatización', ['Agentes de IA', 'n8n', 'LLM', 'RAG', 'Machine Learning', 'Deep Learning', 'NLP']],
+        ['Integración', ['APIs REST', 'SDKs', 'Gateway B2B']],
+        ['DevOps y CI/CD', ['Docker', 'Docker Compose', 'Kubernetes', 'Jenkins', 'GitHub Actions', 'GitLab CI/CD', 'GitFlow'], true],
+        ['Servidores y monitoreo', ['Linux', 'Nginx', 'Apache', 'Prometheus', 'Grafana', 'AWS S3'], true],
       ],
     },
     facts: [
@@ -323,7 +326,7 @@ const CONTENT = {
     ],
     labels: { profile: 'Perfil profesional', experience: 'Experiencia profesional', additional: 'Experiencia complementaria', education: 'Formación académica', projects: 'Proyectos', skills: 'Habilidades técnicas', softSkills: 'Habilidades blandas', courses: 'Cursos y certificaciones', learned: 'Lo que aprendí:', hours: 'h certificadas', coursesWord: 'cursos', grade: 'nota', page: 'Página', updated: 'Actualizado' },
     coursesNote: 'Certificados verificables en <a href="https://platzi.com/p/JhonnyMinian92/">platzi.com/p/JhonnyMinian92</a> y en <a href="https://jhonnyminian92.github.io/#certificados">jhonnyminian92.github.io/#certificados</a>.',
-    profile: 'Ingeniero de Sistemas y Máster en Inteligencia Artificial con más de 8 años desarrollando software y trayectoria en tecnología desde 2010. Como Desarrollador Senior Full Stack en Security Data diseño, construyo y mantengo sistemas distribuidos en producción con <b>Java&nbsp;· Spring Boot</b>, <b>PHP</b>, <b>Angular</b>, <b>React</b> y <b>PostgreSQL</b>, como AutoLink, plataforma de trámites de firma electrónica integrada con telefonía Issabel/Asterisk y APIs de WhatsApp; además desarrollo SDKs en TypeScript y extensiones de Google Chrome. Domino también <b>Laravel</b>, <b>Python</b>, <b>C#</b>, <b>MySQL</b>, <b>Redis</b>, <b>Docker</b>, <b>GitHub</b> y <b>GitLab</b>, y aplico IA a problemas reales: <b>agentes de IA</b>, automatizaciones con <b>n8n</b>, Machine Learning, NLP y RAG. Mi base en soporte, redes, servidores y emprendimiento me da una visión completa, de la infraestructura al producto.',
+    profile: '<b>Forward Deployed Engineer</b> y <b>AI Engineer</b> con una base sólida como <b>Senior Full Stack</b>. Ingeniero de Sistemas y Máster en Inteligencia Artificial, con más de 8 años llevando software a producción y trayectoria en tecnología desde 2010. Trabajo donde el producto se encuentra con el cliente: entiendo su operación, diseño la integración y la pongo en marcha. En Security Data diseñé y construí AutoLink, plataforma distribuida de firma electrónica (<b>Java&nbsp;· Spring Boot</b>, <b>Angular</b>, <b>PostgreSQL</b>) integrada con telefonía Issabel/Asterisk y APIs de WhatsApp, con un gateway B2B y un SDK en TypeScript para que otras empresas e instituciones la integren en sus plataformas. En IA construyo <b>agentes de IA</b>, soluciones con <b>LLM</b> y <b>RAG</b> y automatizaciones con <b>n8n</b>, y aplico Machine Learning, Deep Learning y NLP con <b>Python</b>. Despliego y opero con <b>Docker</b>, <b>Kubernetes</b>, <b>Jenkins</b>, <b>GitHub Actions</b> y <b>GitLab CI/CD</b> sobre Linux, Nginx/Apache y AWS S3, con monitoreo en Prometheus y Grafana. Mi paso por soporte, redes, servidores, atención al cliente y emprendimiento me permite traducir necesidades ambiguas en software que funciona.',
     experience: [
       {
         org: 'Security Data',
@@ -335,16 +338,18 @@ const CONTENT = {
           ['Operador de Registro y Soporte TI', 'jul 2021 — ene 2023'],
         ],
         bullets: [
-          'Desarrollo y mantenimiento full stack de sistemas en producción de una empresa de firma electrónica: servicios backend con <b>Java&nbsp;· Spring Boot</b> y <b>PHP</b>, interfaces con <b>Angular</b>, <b>React</b> y <b>TypeScript</b>, APIs REST, microservicios y capas de datos en <b>PostgreSQL</b>; depuración, refactorización e integración con Asterisk y agentes de IA.',
-          'Diseñé y desarrollé <b>AutoLink</b>, sistema distribuido —Angular, Spring Boot, PostgreSQL, Issabel/Asterisk con PHP 5 y APIs de WhatsApp— que automatiza la emisión y renovación de firma electrónica, con procesos orquestados, gateway B2B con HMAC, extensión de Chrome, PWA y SDK en TypeScript.',
-          'Entregué <b>SingExtension</b> (SDK en TypeScript para integrar AutoLink en plataformas de terceros), <b>EC Google Extension</b> (extensión de Google Chrome con visor de PDF), microfrontends Angular con Nx y Module Federation para gestión documental y <b>Security Image</b>, gestor corporativo de imágenes en producción.',
+          '<b>Forward deployed:</b> trabajo con negocio, operación e integradores externos para llevar el producto a otras empresas e instituciones —levantamiento de requerimientos, diseño de la integración, puesta en producción y acompañamiento técnico—. Empecé en registro y soporte TI, así que conozco de primera mano el recorrido del cliente.',
+          'Diseñé y desarrollé <b>AutoLink</b>, sistema distribuido —Angular, Spring Boot, PostgreSQL, Camunda, Issabel/Asterisk con PHP 5 y APIs de WhatsApp— que automatiza de punta a punta la emisión y renovación de firma electrónica, con un gateway B2B con HMAC y payloads cifrados, extensión de Chrome, PWA y <b>SingExtension</b>, SDK en TypeScript para integrarlo en plataformas de terceros.',
+          '<b>IA aplicada:</b> integración de <b>agentes de IA</b> en sistemas y procesos en producción y desarrollo asistido por agentes, con contexto y memoria reutilizables.',
+          'Desarrollo y mantenimiento full stack de sistemas en producción: servicios con <b>Java&nbsp;· Spring Boot</b> y <b>PHP</b>, interfaces con <b>Angular</b>, <b>React</b> y <b>TypeScript</b>, APIs REST, microservicios y capas de datos en <b>PostgreSQL</b>; depuración, refactorización e integración con Asterisk.',
+          'Entregué <b>EC Google Extension</b> (extensión de Google Chrome con visor de PDF), microfrontends Angular con Nx y Module Federation para gestión documental y <b>Security Image</b>, gestor corporativo de imágenes en producción.',
         ],
       },
       {
         org: 'Codeandolo',
         period: '2010 — actualidad',
         role: 'Desarrollador de software independiente',
-        bullets: ['Aplicaciones de escritorio y web a medida para clientes y proyectos propios. Comencé con <b>Java</b> y <b>C#&nbsp;·&nbsp;.NET</b> y evolucioné hacia <b>PHP&nbsp;·&nbsp;Laravel</b>, <b>Python</b> y <b>TypeScript</b>.'],
+        bullets: ['Aplicaciones de escritorio y web a medida para clientes y proyectos propios, desde el levantamiento de requerimientos hasta la puesta en producción, como Cúspide y Clinical Admin. Comencé con <b>Java</b> y <b>C#&nbsp;·&nbsp;.NET</b>, evolucioné hacia <b>PHP&nbsp;·&nbsp;Laravel</b>, <b>Python</b> y <b>TypeScript</b>, y hoy sumo <b>agentes de IA</b> y automatizaciones con <b>n8n</b>.'],
       },
     ],
     earlier: [
@@ -378,17 +383,17 @@ const CONTENT = {
     ],
     projects: PROJECTS_ES,
     skills: [
-      ['Lenguajes', '<b>Java</b> · <b>PHP</b> · <b>Python</b> · <b>C#</b> · <b>TypeScript</b> · JavaScript · SQL · Kotlin · Scala · Visual Basic'],
+      ['IA y datos', '<b>Agentes de IA</b> · <b>LLM</b> · <b>RAG</b> · <b>n8n</b> · Chatbots con IA · Bases de datos vectoriales · Spring AI · Prompt engineering · <b>Machine Learning</b> · <b>Deep Learning</b> · <b>NLP</b> · Visión artificial · scikit-learn · XGBoost · PyTorch · TensorFlow · Keras · pandas · NumPy · Matplotlib · Seaborn · Jupyter'],
+      ['Forward deployed · integración', 'Levantamiento de requerimientos con negocio y operación · Diseño de integraciones con sistemas de clientes · <b>APIs REST</b> · <b>Gateway B2B</b> · <b>SDKs en TypeScript</b> · HMAC · Cifrado de payloads · Issabel PBX · Asterisk · APIs de WhatsApp · Camunda (BPM) · Puesta en producción y acompañamiento a integradores'],
+      ['Lenguajes', '<b>Java</b> · <b>Python</b> · <b>TypeScript</b> · <b>PHP</b> · <b>C#</b> · JavaScript · SQL · Kotlin · Scala · Visual Basic'],
       ['Backend', '<b>Spring Boot</b> · Spring Security · Spring WebFlux · Spring AI · <b>Laravel</b> · .NET · Node.js · Express · APIs REST · Microservicios · Kafka · Composer · Twig'],
       ['Frontend', '<b>Angular</b> · <b>React</b> · TypeScript · HTML5 · CSS3 · Microfrontends (Nx, Module Federation, Rspack) · PWA · Extensiones de Chrome (Manifest V3) · AngularJS · Diseño responsive'],
       ['Bases de datos', '<b>PostgreSQL</b> · <b>MySQL</b> · <b>Redis</b> · MongoDB · MariaDB · IBM Db2 · Bases de datos vectoriales · Modelado relacional'],
-      ['DevOps y Git', '<b>Docker</b> · <b>GitHub</b> · <b>GitLab</b> · Git · GitFlow · CI/CD · GitHub Actions · Jenkins · Kubernetes · Linux y terminal · Despliegue de aplicaciones'],
-      ['IA y datos', '<b>Agentes de IA</b> · <b>n8n</b> · <b>LLM</b> · <b>RAG</b> · <b>Machine Learning</b> · <b>Deep Learning</b> · <b>NLP</b> · Visión artificial · Prompt engineering · scikit-learn · XGBoost · PyTorch · TensorFlow · Keras · pandas · NumPy · Matplotlib · Seaborn · Jupyter'],
-      ['Integración', 'Issabel PBX · Asterisk · APIs de WhatsApp · Camunda (BPM) · Gateway B2B · HMAC · Cifrado de payloads · SDKs en TypeScript'],
+      ['DevOps y CI/CD', '<b>Docker</b> · <b>Docker Compose</b> · <b>Kubernetes</b> · <b>Jenkins</b> · <b>GitHub Actions</b> · <b>GitLab CI/CD</b> · Pipelines de integración y despliegue continuos · Git · GitFlow · GitHub · GitLab · Despliegue de aplicaciones'],
+      ['Servidores y monitoreo', '<b>Linux</b> · <b>Nginx</b> · <b>Apache</b> · <b>Prometheus</b> · <b>Grafana</b> · AWS S3 · Terminal y Bash · Administración de servidores · Redes · Soporte técnico · Mantenimiento de hardware'],
       ['Seguridad', 'Firma digital y certificados · Cifrado · CSP · Hacking ético · Pentesting (Metasploit) · Seguridad de aplicaciones web'],
       ['Arquitectura', 'Clean Code · SOLID · Clean Architecture · Patrones de diseño · Arquitectura de software · Alta concurrencia · POO · Programación funcional · Pruebas de software · UML'],
-      ['Herramientas', 'VS Code · Cursor · NetBeans · Microsoft Visio'],
-      ['Infraestructura', 'Redes · Servidores · Soporte técnico · Mantenimiento de hardware'],
+      ['Herramientas', 'VS Code · Cursor · NetBeans · Jupyter · Microsoft Visio'],
     ],
     softSkills: [
       ['Liderazgo y motivación de equipos', 'Certificado de 45 h (MIU City University Miami); jefatura de TI en Almacén V&amp;A y Grupo Open.'],
@@ -397,9 +402,9 @@ const CONTENT = {
       ['Inteligencia emocional y empatía', 'Habilidades intra e interpersonales y asertividad (formación en liderazgo).'],
       ['Trabajo en equipo y colaboración', 'Coordinación con equipos de desarrollo, soporte y operación.'],
       ['Negociación y manejo de conflictos', 'Negociación de cartera vencida y prelegal en Gestiona GTX.'],
-      ['Orientación al cliente', 'Atención y asesoría en Diners Club, Supercompu TIC y Marcimex.'],
+      ['Orientación al cliente y stakeholders', 'Trato directo con negocio, operación e integradores; asesoría en Diners Club, Supercompu TIC y Marcimex.'],
       ['Pensamiento analítico', 'Análisis de sistemas, procesos y riesgo antes de diseñar.'],
-      ['Aprendizaje continuo y adaptabilidad', `${COURSE_COUNT} cursos certificados; de soporte TI a Senior Full Stack e IA.`],
+      ['Aprendizaje continuo y adaptabilidad', `${COURSE_COUNT} cursos certificados; de soporte TI a Senior Full Stack, FDE e IA.`],
       ['Iniciativa y emprendimiento', 'Fundador de Supercompu TIC; desarrollador independiente desde 2010.'],
       ['Organización y gestión del tiempo', 'Ingeniería y máster cursados mientras trabajaba.'],
       ['Responsabilidad y compromiso', 'Sistemas en producción y promociones internas en Security Data.'],
@@ -410,17 +415,18 @@ const CONTENT = {
     lang: 'en',
     locale: 'en-US',
     file: 'Jhonny-Minan-CV-EN.pdf',
-    docTitle: 'Jhonny Miñan — Curriculum Vitae',
-    title: 'Senior Software Engineer · Full Stack · Artificial Intelligence',
+    docTitle: 'Jhonny Miñan — Curriculum Vitae · Forward Deployed Engineer · AI Engineer',
+    title: 'Forward Deployed Engineer · AI Engineer · Senior Full Stack',
     subtitle: 'Systems Engineer · Master’s in Artificial Intelligence',
     stack: {
       label: 'Technologies I master',
       groups: [
-        ['Languages', ['Java', 'PHP', 'Python', 'C#', 'TypeScript']],
+        ['AI &amp; automation', ['AI agents', 'LLMs', 'RAG', 'n8n', 'Machine Learning', 'Deep Learning', 'NLP'], true],
+        ['Languages &amp; frameworks', ['Java', 'Python', 'TypeScript', 'PHP', 'C#', 'Spring Boot', 'Angular', 'Laravel', 'React'], true],
         ['Databases', ['PostgreSQL', 'MySQL', 'Redis']],
-        ['Frameworks', ['Spring Boot', 'Laravel', 'Angular', 'React']],
-        ['DevOps &amp; Git', ['Docker', 'GitHub', 'GitLab']],
-        ['AI &amp; automation', ['AI agents', 'n8n', 'LLMs', 'RAG', 'Machine Learning', 'Deep Learning', 'NLP']],
+        ['Integration', ['REST APIs', 'SDKs', 'B2B gateway']],
+        ['DevOps &amp; CI/CD', ['Docker', 'Docker Compose', 'Kubernetes', 'Jenkins', 'GitHub Actions', 'GitLab CI/CD', 'GitFlow'], true],
+        ['Servers &amp; monitoring', ['Linux', 'Nginx', 'Apache', 'Prometheus', 'Grafana', 'AWS S3'], true],
       ],
     },
     facts: [
@@ -432,7 +438,7 @@ const CONTENT = {
     ],
     labels: { profile: 'Professional profile', experience: 'Professional experience', additional: 'Additional experience', education: 'Education', projects: 'Projects', skills: 'Technical skills', softSkills: 'Soft skills', courses: 'Courses and certifications', learned: 'What I learned:', hours: 'certified hours', coursesWord: 'courses', grade: 'grade', page: 'Page', updated: 'Updated' },
     coursesNote: 'Certificates can be verified at <a href="https://platzi.com/p/JhonnyMinian92/">platzi.com/p/JhonnyMinian92</a> and <a href="https://jhonnyminian92.github.io/#certificados">jhonnyminian92.github.io/#certificados</a>.',
-    profile: 'Systems Engineer with a Master’s in Artificial Intelligence, 8+ years of software development experience and a career in technology since 2010. As a Senior Full Stack Developer at Security Data, I design, build and maintain distributed production systems with <b>Java&nbsp;· Spring Boot</b>, <b>PHP</b>, <b>Angular</b>, <b>React</b> and <b>PostgreSQL</b>, such as AutoLink, an electronic-signature platform integrated with Issabel/Asterisk telephony and WhatsApp APIs; I also build TypeScript SDKs and Google Chrome extensions. I am equally proficient in <b>Laravel</b>, <b>Python</b>, <b>C#</b>, <b>MySQL</b>, <b>Redis</b>, <b>Docker</b>, <b>GitHub</b> and <b>GitLab</b>, and I apply AI to real problems: <b>AI agents</b>, <b>n8n</b> automations, Machine Learning, NLP and RAG. A background in IT support, networking, servers and entrepreneurship gives me a full view, from infrastructure to product.',
+    profile: '<b>Forward Deployed Engineer</b> and <b>AI Engineer</b> with a strong <b>Senior Full Stack</b> foundation. Systems Engineer with a Master’s in Artificial Intelligence, 8+ years shipping software to production and a career in technology since 2010. I work where the product meets the client: I learn how their operation runs, design the integration and take it live. At Security Data I designed and built AutoLink, a distributed electronic-signature platform (<b>Java&nbsp;· Spring Boot</b>, <b>Angular</b>, <b>PostgreSQL</b>) integrated with Issabel/Asterisk telephony and WhatsApp APIs, with a B2B gateway and a TypeScript SDK that let other companies and institutions embed it in their own platforms. On the AI side I build <b>AI agents</b>, <b>LLM</b> and <b>RAG</b> solutions and <b>n8n</b> automations, and I apply Machine Learning, Deep Learning and NLP with <b>Python</b>. I ship and run software with <b>Docker</b>, <b>Kubernetes</b>, <b>Jenkins</b>, <b>GitHub Actions</b> and <b>GitLab CI/CD</b> on Linux, Nginx/Apache and AWS S3, monitored with Prometheus and Grafana. A background in IT support, networking, servers, customer-facing roles and entrepreneurship lets me turn ambiguous needs into software that works.',
     experience: [
       {
         org: 'Security Data',
@@ -444,16 +450,18 @@ const CONTENT = {
           ['Registration Operator &amp; IT Support', 'Jul 2021 — Jan 2023'],
         ],
         bullets: [
-          'Full stack development and maintenance of production systems for an electronic-signature company: backend services with <b>Java&nbsp;· Spring Boot</b> and <b>PHP</b>, interfaces with <b>Angular</b>, <b>React</b> and <b>TypeScript</b>, REST APIs, microservices and <b>PostgreSQL</b> data layers; debugging, refactoring and integrations with Asterisk and AI agents.',
-          'Designed and built <b>AutoLink</b>, a distributed system —Angular, Spring Boot, PostgreSQL, Issabel/Asterisk with PHP 5 and WhatsApp APIs— that automates the issuance and renewal of electronic signatures, with orchestrated workflows, an HMAC-secured B2B gateway, a Chrome extension, a PWA and a TypeScript SDK.',
-          'Delivered <b>SingExtension</b> (TypeScript SDK that embeds AutoLink in third-party platforms), <b>EC Google Extension</b> (Google Chrome extension with a PDF viewer), Angular microfrontends with Nx and Module Federation for document management, and <b>Security Image</b>, a corporate image manager in production.',
+          '<b>Forward deployed:</b> I work with business, operations and external integrators to bring the product into other companies and institutions —requirements discovery, integration design, go-live and technical guidance. Having started on the registration and IT support desk, I know the customer journey first-hand.',
+          'Designed and built <b>AutoLink</b>, a distributed system —Angular, Spring Boot, PostgreSQL, Camunda, Issabel/Asterisk with PHP 5 and WhatsApp APIs— that automates electronic-signature issuance and renewal end to end, with an HMAC-secured B2B gateway with encrypted payloads, a Chrome extension, a PWA and <b>SingExtension</b>, a TypeScript SDK that embeds it in third-party platforms.',
+          '<b>Applied AI:</b> integration of <b>AI agents</b> into production systems and processes, and agent-assisted development with reusable context and memory.',
+          'Full stack development and maintenance of production systems: <b>Java&nbsp;· Spring Boot</b> and <b>PHP</b> services, <b>Angular</b>, <b>React</b> and <b>TypeScript</b> interfaces, REST APIs, microservices and <b>PostgreSQL</b> data layers; debugging, refactoring and Asterisk integrations.',
+          'Delivered <b>EC Google Extension</b> (Google Chrome extension with a PDF viewer), Angular microfrontends with Nx and Module Federation for document management, and <b>Security Image</b>, a corporate image manager in production.',
         ],
       },
       {
         org: 'Codeandolo',
         period: '2010 — present',
         role: 'Independent Software Developer',
-        bullets: ['Custom desktop and web applications for clients and own projects. I started with <b>Java</b> and <b>C#&nbsp;·&nbsp;.NET</b> and moved on to <b>PHP&nbsp;·&nbsp;Laravel</b>, <b>Python</b> and <b>TypeScript</b>.'],
+        bullets: ['Custom desktop and web applications for clients and own projects, from requirements to production, such as Cúspide and Clinical Admin. I started with <b>Java</b> and <b>C#&nbsp;·&nbsp;.NET</b>, moved on to <b>PHP&nbsp;·&nbsp;Laravel</b>, <b>Python</b> and <b>TypeScript</b>, and now also build <b>AI agents</b> and <b>n8n</b> automations.'],
       },
     ],
     earlier: [
@@ -487,17 +495,17 @@ const CONTENT = {
     ],
     projects: PROJECTS_EN,
     skills: [
-      ['Languages', '<b>Java</b> · <b>PHP</b> · <b>Python</b> · <b>C#</b> · <b>TypeScript</b> · JavaScript · SQL · Kotlin · Scala · Visual Basic'],
+      ['AI &amp; data', '<b>AI agents</b> · <b>LLMs</b> · <b>RAG</b> · <b>n8n</b> · AI chatbots · Vector databases · Spring AI · Prompt engineering · <b>Machine Learning</b> · <b>Deep Learning</b> · <b>NLP</b> · Computer vision · scikit-learn · XGBoost · PyTorch · TensorFlow · Keras · pandas · NumPy · Matplotlib · Seaborn · Jupyter'],
+      ['Forward deployed · integration', 'Requirements discovery with business and operations · Integration design with client systems · <b>REST APIs</b> · <b>B2B gateway</b> · <b>TypeScript SDKs</b> · HMAC · Payload encryption · Issabel PBX · Asterisk · WhatsApp APIs · Camunda (BPM) · Go-live and integrator support'],
+      ['Languages', '<b>Java</b> · <b>Python</b> · <b>TypeScript</b> · <b>PHP</b> · <b>C#</b> · JavaScript · SQL · Kotlin · Scala · Visual Basic'],
       ['Backend', '<b>Spring Boot</b> · Spring Security · Spring WebFlux · Spring AI · <b>Laravel</b> · .NET · Node.js · Express · REST APIs · Microservices · Kafka · Composer · Twig'],
       ['Frontend', '<b>Angular</b> · <b>React</b> · TypeScript · HTML5 · CSS3 · Microfrontends (Nx, Module Federation, Rspack) · PWA · Chrome Extensions (Manifest V3) · AngularJS · Responsive design'],
       ['Databases', '<b>PostgreSQL</b> · <b>MySQL</b> · <b>Redis</b> · MongoDB · MariaDB · IBM Db2 · Vector databases · Relational modeling'],
-      ['DevOps &amp; Git', '<b>Docker</b> · <b>GitHub</b> · <b>GitLab</b> · Git · GitFlow · CI/CD · GitHub Actions · Jenkins · Kubernetes · Linux &amp; terminal · Application deployment'],
-      ['AI &amp; data', '<b>AI agents</b> · <b>n8n</b> · <b>LLMs</b> · <b>RAG</b> · <b>Machine Learning</b> · <b>Deep Learning</b> · <b>NLP</b> · Computer vision · Prompt engineering · scikit-learn · XGBoost · PyTorch · TensorFlow · Keras · pandas · NumPy · Matplotlib · Seaborn · Jupyter'],
-      ['Integration', 'Issabel PBX · Asterisk · WhatsApp APIs · Camunda (BPM) · B2B gateway · HMAC · Payload encryption · TypeScript SDKs'],
+      ['DevOps &amp; CI/CD', '<b>Docker</b> · <b>Docker Compose</b> · <b>Kubernetes</b> · <b>Jenkins</b> · <b>GitHub Actions</b> · <b>GitLab CI/CD</b> · Continuous integration and delivery pipelines · Git · GitFlow · GitHub · GitLab · Application deployment'],
+      ['Servers &amp; monitoring', '<b>Linux</b> · <b>Nginx</b> · <b>Apache</b> · <b>Prometheus</b> · <b>Grafana</b> · AWS S3 · Terminal &amp; Bash · Server administration · Networking · IT support · Hardware maintenance'],
       ['Security', 'Digital signatures &amp; certificates · Encryption · CSP · Ethical hacking · Pentesting (Metasploit) · Web application security'],
       ['Architecture', 'Clean Code · SOLID · Clean Architecture · Design patterns · Software architecture · High concurrency · OOP · Functional programming · Software testing · UML'],
-      ['Tools', 'VS Code · Cursor · NetBeans · Microsoft Visio'],
-      ['Infrastructure', 'Networking · Servers · IT support · Hardware maintenance'],
+      ['Tools', 'VS Code · Cursor · NetBeans · Jupyter · Microsoft Visio'],
     ],
     softSkills: [
       ['Leadership &amp; team motivation', '45-hour Leadership certificate (MIU City University Miami); head of IT at Almacén V&amp;A and Grupo Open.'],
@@ -506,9 +514,9 @@ const CONTENT = {
       ['Emotional intelligence &amp; empathy', 'Intra- and interpersonal skills and assertiveness (leadership training).'],
       ['Teamwork &amp; collaboration', 'Coordination with development, support and operations teams.'],
       ['Negotiation &amp; conflict management', 'Negotiation of overdue and pre-legal portfolios at Gestiona GTX.'],
-      ['Customer focus', 'Customer service and advice at Diners Club, Supercompu TIC and Marcimex.'],
+      ['Customer &amp; stakeholder focus', 'Direct work with business, operations and integrators; advisory roles at Diners Club, Supercompu TIC and Marcimex.'],
       ['Analytical thinking', 'Analysis of systems, processes and risk before designing.'],
-      ['Continuous learning &amp; adaptability', `${COURSE_COUNT} certified courses; from IT support to Senior Full Stack and AI.`],
+      ['Continuous learning &amp; adaptability', `${COURSE_COUNT} certified courses; from IT support to Senior Full Stack, FDE and AI.`],
       ['Initiative &amp; entrepreneurship', 'Founder of Supercompu TIC; independent developer since 2010.'],
       ['Organization &amp; time management', 'Engineering degree and master’s completed while working.'],
       ['Responsibility &amp; commitment', 'Production systems and internal promotions at Security Data.'],
@@ -544,7 +552,7 @@ h1{font-size:21pt;line-height:1.05;font-weight:700;letter-spacing:-.025em;color:
 .sb-label{margin-bottom:1.6mm;font-size:7.4pt;font-weight:650;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
 .sb-groups{display:grid;grid-template-columns:max-content max-content;justify-content:space-between;gap:1.6mm 5mm}
 .sb-group{display:flex;align-items:center;flex-wrap:wrap;gap:1.3mm}
-.sb-group:last-child:nth-child(odd){grid-column:1/-1}
+.sb-group.wide{grid-column:1/-1}
 .sb-group > span{width:25.5mm;font-size:7.3pt;font-weight:600;line-height:1.2;color:var(--accent-ink)}
 .sb-group b{padding:.4mm 1.6mm;border:.6pt solid var(--accent-line);border-radius:1.2mm;background:#fff;font-size:8.2pt;font-weight:650;line-height:1.35;color:var(--ink);white-space:nowrap}
 
@@ -561,7 +569,10 @@ h3.sub{display:flex;align-items:baseline;gap:1.6mm;margin:2mm 0 .4mm;font-size:8
 h3.sub small{font-family:Plex,monospace;font-size:7pt;font-weight:400;letter-spacing:0;color:var(--faint)}
 .profile{font-size:8.9pt;line-height:1.56;color:var(--text)}
 
-.job{display:grid;grid-template-columns:31mm 1fr;column-gap:5mm;padding:2mm 0;break-inside:avoid}
+/* A job may split across pages, but only between bullets: kept whole, the Security Data entry leaves half of page 1 empty. */
+.job{display:grid;grid-template-columns:31mm 1fr;column-gap:5mm;padding:2mm 0}
+.org,.role,.roles{break-after:avoid}
+.roles,.bullets li{break-inside:avoid}
 .job + .job{border-top:.6pt solid var(--line)}
 .when{font-family:Plex,monospace;font-size:7.6pt;line-height:1.75;color:var(--muted);padding-top:.5mm}
 .org{font-size:10.4pt;font-weight:650;color:var(--ink);letter-spacing:-.01em}
@@ -684,7 +695,7 @@ function render(c) {
     </div>
     <div class="stackband">
       <div class="sb-label">${c.stack.label}</div>
-      <div class="sb-groups">${c.stack.groups.map(([label, items]) => `<div class="sb-group"><span>${label}</span>${items.map((t) => `<b>${t}</b>`).join('')}</div>`).join('')}</div>
+      <div class="sb-groups">${c.stack.groups.map(([label, items, wide]) => `<div class="sb-group${wide ? ' wide' : ''}"><span>${label}</span>${items.map((t) => `<b>${t}</b>`).join('')}</div>`).join('')}</div>
     </div>
   </header>
 

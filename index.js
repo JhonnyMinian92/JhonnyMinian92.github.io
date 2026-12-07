@@ -31,9 +31,9 @@ document.addEventListener('DOMContentLoaded', () => {
     'Ingeniería de software con una trayectoria que hoy': 'Software engineering with a career that now',
     'converge en IA.': 'converges in AI.',
     'Soy': "I'm",
-    ', ingeniero de sistemas y máster en Inteligencia Artificial. Empecé en soporte, redes y servidores; pasé por análisis de sistemas y emprendimiento; y hoy trabajo en': ', a systems engineer with a master’s degree in Artificial Intelligence. I started in IT support, networking and servers; moved into systems analysis and entrepreneurship; and now work in',
-    'ingeniería de software full stack, IA aplicada, agentes y automatización': 'full-stack software engineering, applied AI, agents and automation',
-    '. Entiendo el sistema completo —datos, servicios, interfaz y operación— y llevo una idea desde el problema hasta un producto que funciona en producción.': '. I understand the whole system —data, services, interface and operations— and take an idea from the initial problem to a working product in production.',
+    ', ingeniero de sistemas y máster en Inteligencia Artificial. Empecé en soporte, redes y servidores; pasé por análisis de sistemas y emprendimiento; y hoy trabajo como': ', a systems engineer with a master’s degree in Artificial Intelligence. I started in IT support, networking and servers; moved into systems analysis and entrepreneurship; and now work as a',
+    'Forward Deployed Engineer y AI Engineer': 'Forward Deployed Engineer and AI Engineer',
+    ', con una base sólida full stack: llevo software, integraciones, agentes de IA y automatización a la operación real de clientes y empresas. Entiendo el sistema completo —datos, servicios, interfaz y operación— y llevo una idea desde el problema hasta un producto que funciona en producción.': ', with a solid full-stack foundation: I bring software, integrations, AI agents and automation into the real operations of clients and companies. I understand the whole system —data, services, interface and operations— and take an idea from the initial problem to a working product in production.',
     'Ver trayectoria': 'View experience',
     'Contactarme': 'Contact me',
     '8+ años': '8+ years',
@@ -93,13 +93,12 @@ document.addEventListener('DOMContentLoaded', () => {
     'Frontend y extensiones': 'Frontend and extensions',
     'Interfaces web, microfrontends con Module Federation y extensiones de Google Chrome para flujos operativos.': 'Web interfaces, Module Federation microfrontends and Google Chrome extensions for operational workflows.',
     'Inteligencia Artificial': 'Artificial Intelligence',
-    'IA aplicada al desarrollo y al producto: agentes, automatización, NLP, visión artificial y modelos de aprendizaje automático.': 'AI applied to software development and products: agents, automation, NLP, computer vision and machine learning.',
+    'IA aplicada al desarrollo y al producto: agentes, LLM y RAG, automatización con n8n, NLP, visión artificial y modelos de aprendizaje automático.': 'AI applied to software development and products: agents, LLMs and RAG, n8n automation, NLP, computer vision and machine learning.',
     'Datos e integración': 'Data and integration',
     'Modelado, persistencia y servicios externos para sistemas que necesitan comunicarse de forma confiable.': 'Data modeling, persistence and external services for systems that need to communicate reliably.',
-    'Automatización e infraestructura': 'Automation and infrastructure',
-    'Tareas repetitivas convertidas en flujos reproducibles, sobre una base práctica en soporte, redes y servidores.': 'Turn repetitive tasks into repeatable workflows, backed by practical experience in IT support, networking and servers.',
-    'Producto y contexto': 'Product and context',
-    'Traducción de necesidades de usuarios y de la operación en decisiones técnicas, documentación y software útil.': 'Translate user and operational needs into technical decisions, documentation and useful software.',
+    'DevOps e infraestructura': 'DevOps and infrastructure',
+    'Contenedores, pipelines de CI/CD, servidores y monitoreo para llevar el software a producción y mantenerlo estable, sobre una base práctica en soporte, redes y servidores.': 'Containers, CI/CD pipelines, servers and monitoring to take software to production and keep it stable, backed by practical experience in IT support, networking and servers.',
+    'Trabajo junto al cliente: entiendo su operación, diseño la integración —APIs, SDKs, gateway B2B— y la llevo a producción, traduciendo necesidades ambiguas en software útil.': 'I work alongside the client: I learn how their operation runs, design the integration —APIs, SDKs, B2B gateway— and take it to production, turning ambiguous needs into useful software.',
     'TRAYECTORIA': 'CAREER',
     'Historia profesional': 'Career history',
     'Una progresión que se puede': 'A progression you can',
@@ -110,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '2021 — ACTUALIDAD': '2021 — PRESENT',
     'Desarrollador Senior Full Stack': 'Senior Full Stack Developer',
     'Ingresé como Operador de Registro y Soporte TI y pasé a desarrollo: Full Stack Junior desde diciembre de 2022 y Mid-Level desde marzo de 2024. Desarrollo y mantengo sistemas en producción con PHP, Java y JavaScript: servicios backend, integración de APIs, capas de datos, depuración y refactorización. Desarrollé': 'I joined as a Registration Operator and IT Support specialist, then moved into development: Junior Full Stack from December 2022 and Mid-Level from March 2024. I build and maintain production systems with PHP, Java and JavaScript, including backend services, API integrations, data layers, debugging and refactoring. I developed',
-    ', que creció de de un formulario de registro a una plataforma distribuida de emisión y continuidad de trámites de firma electrónica: a partir de un enlace cifrado recupera la solicitud, valida identidad, RUC y trámites en curso, reutiliza documentos en renovaciones y lleva al usuario a su siguiente tarea (biometría, vídeo, pago o revisión) sobre procesos orquestados. Posteriormente, incluye un gateway B2B con autenticación HMAC y payloads cifrados, y Posterior maduro como una extensión de Chrome + PWA y un SDK en TypeScript para integradores. También entregué las extensiones SingExtension y EC Google Extension (visor de PDF) y trabajo con arquitectura de microfrontends.': '. AutoLink evolved from a registration form into a distributed platform for issuing and continuing electronic-signature procedures. An encrypted link restores a request, validates identity, tax ID and in-progress procedures, reuses documents for renewals, and guides users to their next task —biometrics, video, payment or review— through orchestrated workflows. The platform also includes a B2B gateway with HMAC authentication and encrypted payloads, a Chrome extension, a PWA and a TypeScript SDK for integrators. I also delivered the SingExtension and EC Google Extension (PDF viewer) and work with microfrontend architecture.',
+    ', que creció de un formulario de registro a una plataforma distribuida de emisión y continuidad de trámites de firma electrónica: a partir de un enlace cifrado recupera la solicitud, valida identidad, RUC y trámites en curso, reutiliza documentos en renovaciones y lleva al usuario a su siguiente tarea (biometría, vídeo, pago o revisión) sobre procesos orquestados. Después incorporó un gateway B2B con autenticación HMAC y payloads cifrados y maduró como extensión de Chrome + PWA. También entregué SingExtension, un SDK en TypeScript para que otras empresas e instituciones integren AutoLink en sus plataformas, y EC Google Extension (extensión de Chrome con visor de PDF), y trabajo con arquitectura de microfrontends. Trabajo de cerca con negocio, operación e integradores externos para llevar cada integración a producción.': '. AutoLink evolved from a registration form into a distributed platform for issuing and continuing electronic-signature procedures. An encrypted link restores a request, validates identity, tax ID and in-progress procedures, reuses documents for renewals, and guides users to their next task —biometrics, video, payment or review— through orchestrated workflows. It later added a B2B gateway with HMAC authentication and encrypted payloads and matured into a Chrome extension + PWA. I also delivered SingExtension, a TypeScript SDK that lets other companies and institutions embed AutoLink in their own platforms, and EC Google Extension (a Chrome extension with a PDF viewer), and I work with microfrontend architecture. I work closely with business, operations and external integrators to take each integration to production.',
     'Agent AI': 'AI Agents',
     'Ver formulario AutoLink ↗': 'View AutoLink form ↗',
     'Oficial de Crédito': 'Credit Officer',
@@ -209,7 +208,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'Universidad Técnica de Machala · trabajo de titulación: sistema web de gestión de transporte y seguimiento de carga por GPS (publicado en 2020, ISBN 9786203032277)': 'Technical University of Machala · capstone: web-based transport management and GPS cargo-tracking system (published in 2020, ISBN 9786203032277)',
     'Formación complementaria': 'Additional training',
     'Programación en Python': 'Python Programming',
-    'AWS Machine Learning Foundations (2026) · Programación en Python (2025)': 'AWS Machine Learning Foundations (2026) · Python Programming (2025)',
+    'AWS Machine Learning Foundations (2026) · Programación en Python, título propio UNIR de 75 h (2026) · n8n: de cero a chatbot con IA (2026)': 'AWS Machine Learning Foundations (2026) · Python Programming, 75-hour UNIR university certificate (2026) · n8n: From Zero to AI Chatbot (2026)',
     'Java, Spring Boot y Android': 'Java, Spring Boot and Android',
     'Fundamentos de Java Spring Boot · Programación Orientada a Objetos con Java SE · Firebase para Android · Programación Básica': 'Java Spring Boot Fundamentals · Object-Oriented Programming with Java SE · Firebase for Android · Programming Fundamentals',
     'ÁREAS DE LA MAESTRÍA': 'MASTER’S COURSEWORK',
@@ -451,22 +450,21 @@ document.addEventListener('DOMContentLoaded', () => {
       isEnglish ? 'Filter certificates' : 'Filtrar certificados',
     );
 
-    const title = isEnglish
-      ? 'Jhonny Miñan | Senior Software Engineer · AI'
-      : 'Jhonny Miñan | Ingeniero de Software Senior · IA';
+    // Same title in both languages: recruiters search for these role names in English.
+    const title = 'Jhonny Miñan | Forward Deployed Engineer · AI Engineer';
     document.title = title;
     document.querySelector('meta[name="description"]')?.setAttribute(
       'content',
       isEnglish
-        ? 'Jhonny Miñan — Senior Full Stack Software Engineer focused on Artificial Intelligence. 8+ years building software, with a background in IT support, networking, infrastructure and systems analysis. Master’s in AI (UNIR).'
-        : 'Jhonny Miñan — Senior Software Engineer Full Stack orientado a Inteligencia Artificial. 8+ años desarrollando software, con una base previa en soporte, redes, infraestructura y análisis de sistemas. Máster en IA (UNIR).',
+        ? 'Jhonny Miñan — Forward Deployed Engineer and AI Engineer with a Senior Full Stack foundation. 8+ years shipping software to production: client integrations, AI agents, LLMs, RAG and n8n, Java · Spring Boot, Angular, Python and DevOps (Docker, Kubernetes, CI/CD). Master’s in AI (UNIR).'
+        : 'Jhonny Miñan — Forward Deployed Engineer y AI Engineer con base Senior Full Stack. 8+ años llevando software a producción: integraciones con clientes, agentes de IA, LLM, RAG y n8n, Java · Spring Boot, Angular, Python y DevOps (Docker, Kubernetes, CI/CD). Máster en IA (UNIR).',
     );
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', title);
     document.querySelector('meta[property="og:description"]')?.setAttribute(
       'content',
       isEnglish
-        ? 'Professional experience, software engineering, applied AI, automation and the EcuApp vision.'
-        : 'Trayectoria profesional, ingeniería de software, IA aplicada, automatización y visión de EcuApp.',
+        ? 'Forward Deployed Engineer and AI Engineer: client integrations, applied AI, agents, automation, DevOps and the EcuApp vision.'
+        : 'Forward Deployed Engineer y AI Engineer: integraciones con clientes, IA aplicada, agentes, automatización, DevOps y visión de EcuApp.',
     );
     document.querySelector('.skip-link')?.replaceChildren(
       document.createTextNode(isEnglish ? 'Skip to content' : 'Saltar al contenido'),
