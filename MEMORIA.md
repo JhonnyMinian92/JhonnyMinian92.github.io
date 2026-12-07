@@ -816,11 +816,20 @@ Mnemosine / Mnemonise no aparece en la lista proporcionada por Jhonny el 2026-10
 
 Estado: repositorios privados en desarrollo activo (actualizados entre agosto y septiembre de 2026). No presentarlos como productos terminados ni inventar funcionalidades más allá de la descripción oficial de cada repositorio.
 
+## Actualización del 2026-12-07 (dato declarado por Jhonny)
+
+- **Mnemosine** y **Hefesto** tienen la **V1 cerrada**. El resto de sistemas sigue en desarrollo.
+- Regla de versión de EcuApp: un producto se comunica como *V1 cerrada* solo cuando su primera versión está cerrada; todo lo demás, como *En desarrollo*.
+- El portafolio oficial vigente de EcuApp tiene **15 productos** (además de los 10 sistemas anteriores: Mnemosine, Peitho, Afrodita, Helios y Fitness) y se publica en https://ecuapp.github.io/. Su fuente de verdad es `PRODUCTS` en `EcuApp/ecuapp.github.io/assets/site.js`; ante cualquier diferencia, prevalece esa fuente.
+- Hefesto se describe en el sitio de EcuApp como ERP modular con frontend React/Vite y API Java Spring Boot sobre PostgreSQL.
+- Repositorios: Mnemosine en https://github.com/EcuApp/mnemosine y Peitho en https://github.com/EcuApp/peitho. Afrodita es el único repositorio de producto con código público.
+- Los perfiles de la organización en GitHub (`EcuApp/.github`, público, y `EcuApp/.github-private`, solo miembros) se mantienen alineados con el sitio de EcuApp.
+
 ---
 
 # 15. MNEMOSINE / MNEMONISE
 
-Mnemosine es la pieza central del ecosistema.
+Mnemosine es la pieza central del ecosistema. Estado: **V1 cerrada** (dato declarado por Jhonny, 2026-12-07).
 
 Su propósito general es servir como arquitectura de:
 
@@ -1910,7 +1919,7 @@ Es ingeniero de sistemas por la Universidad Técnica de Machala y cursó una Mae
 
 Trabaja con tecnologías como Java, Spring, PHP, JavaScript, TypeScript, Python, Angular, Node.js, APIs REST, microservicios, SQL, PostgreSQL, MySQL, Redis, Docker y herramientas de desarrollo modernas. Su especialización actual incluye IA aplicada, Machine Learning, agentes, automatización y memoria/contexto.
 
-EcuApp es la visión de startup/producto que pretende reunir ingeniería, IA, agentes, memoria, automatización y producto. Mnemosine/Mnemonise es la arquitectura central de memoria y contexto. La suite incluye sistemas de gestión (Hefesto, Mercurio, Atenea, Panacea), seguridad y documentos (Heimdall, Tyr) y servicios de IA para voz y documentos (Forcis, Poseidon, Loki, Thot).
+EcuApp es la visión de startup/producto que pretende reunir ingeniería, IA, agentes, memoria, automatización y producto. Mnemosine/Mnemonise es la arquitectura central de memoria y contexto. Mnemosine y Hefesto tienen la V1 cerrada (2026-12-07); el portafolio oficial completo está en https://ecuapp.github.io/. La suite incluye sistemas de gestión (Hefesto, Mercurio, Atenea, Panacea), seguridad y documentos (Heimdall, Tyr) y servicios de IA para voz y documentos (Forcis, Poseidon, Loki, Thot).
 
 Su filosofía técnica busca reutilización, continuidad de contexto, skills desacopladas, arquitectura reusable y agentes capaces de trabajar con memoria persistente.
 

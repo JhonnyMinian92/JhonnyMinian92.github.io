@@ -180,7 +180,7 @@ const PROJECTS_ES = [
     items: [
       {
         name: 'Mnemosine',
-        meta: 'Memoria y contexto para agentes de IA · V1 en pruebas',
+        meta: 'Plataforma de memoria y contexto para agentes de IA · V1 cerrada',
         text: 'Arquitectura de memoria de corto y largo plazo, episódica, semántica, procedimental y de entidades, con conocimiento, reglas, tareas y skills reutilizables por rol, lenguaje y arquitectura. Una API entrega a cada proyecto solo el contexto que necesita para que los agentes den continuidad al trabajo entre sesiones.',
         stack: ['Agentes de IA', 'API', 'Markdown', 'JSON'],
       },
@@ -262,7 +262,7 @@ const PROJECTS_EN = [
     items: [
       {
         name: 'Mnemosine',
-        meta: 'Memory and context for AI agents · V1 in testing',
+        meta: 'Memory and context platform for AI agents · V1 complete',
         text: 'Short- and long-term, episodic, semantic, procedural and entity memory architecture, with knowledge, rules, tasks and reusable skills by role, language and architecture. An API gives each project only the context it needs so agents can carry work forward across sessions.',
         stack: ['AI agents', 'API', 'Markdown', 'JSON'],
       },
