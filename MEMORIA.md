@@ -825,6 +825,14 @@ Estado: repositorios privados en desarrollo activo (actualizados entre agosto y 
 - Repositorios: Mnemosine en https://github.com/EcuApp/mnemosine y Peitho en https://github.com/EcuApp/peitho. Afrodita es el único repositorio de producto con código público.
 - Los perfiles de la organización en GitHub (`EcuApp/.github`, público, y `EcuApp/.github-private`, solo miembros) se mantienen alineados con el sitio de EcuApp.
 
+## Actualización del 2026-12-23 (estado comprobado en los repositorios)
+
+- El portafolio tiene **17 productos**: se suman **Citizens** (datos de personas por cédula) y **Pymes** (datos de negocios por RUC), publicados en https://ecuapp.net/app-citizens-ec y https://ecuapp.net/app-pymes-ec.
+- **Todos los repositorios de producto son privados**, Afrodita incluido. Reemplaza lo dicho el 2026-12-07.
+- **Mercurio no firma**: arma el XML y lo hace firmar en **Tyr**, que custodia el certificado. No comparten librerías de firma.
+- **Afrodita** está hecha en Java · Spring Boot con consola Next.js, no en TypeScript, y reúne WhatsApp, Messenger, Instagram y Telegram.
+- **Hefesto** incluye la tienda en línea de cada negocio y es la tecnología de **El Veci**.
+
 ---
 
 # 15. MNEMOSINE / MNEMONISE
